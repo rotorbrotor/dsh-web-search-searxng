@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SearXNG web search",
+    "description": "Adds a search provider (id: searxng) so web_search runs through your self-hosted SearXNG instance. Set the instance address on the plugin row config (baseURL; optionally language, categories, engines, authHeader, timeoutMs), then pick SearXNG on the Settings Web search provider page or set searchProvider: searxng on the web service. The instance must enable the JSON response format (search.formats in settings.yml). web_fetch is unaffected; disabling the bundle removes the provider."
+  }
+}

@@ -1,0 +1,5 @@
+# Inserts the plugin row that the profile patch's `- id: web-search-searxng`
+# config entry targets. The profile supplies its own config (baseURL, language).
+- insert:
+    - id: web-search-searxng
+      name: '@local/dsh-web-search-searxng'

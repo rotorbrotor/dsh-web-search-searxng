@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SearXNG-Websuche",
+    "description": "Fügt einen Suchanbieter (id: searxng) hinzu, damit web_search über Ihre selbst gehostete SearXNG-Instanz laeuft. Adresse in der Plugin-Konfiguration setzen (baseURL; optional language, categories, engines, authHeader, timeoutMs), dann SearXNG auf der Einstellungen-Seite „Websuche-Anbieter“ wählen oder searchProvider: searxng beim Web-Dienst setzen. Die Instanz muss das JSON-Format aktivieren (search.formats in settings.yml). web_fetch bleibt unberührt; das Deaktivieren des Bunds entfernt den Anbieter."
+  }
+}
